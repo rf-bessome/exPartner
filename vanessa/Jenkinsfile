@@ -1,0 +1,141 @@
+// Pipeline расширения «УТ_ЕС_11_4_ПереоценкаТоваров».
+//
+// Стадии:
+//   1. Checkout, Build, SonarQube, Quality Gate  — как в базовом job (Linux-агент, sh).
+//   2. Дымовые тесты 1С — отдельная стадия на агенте с установленной платформой 1С.
+//      Запускает модуль _ТестыПереоценкиСервер через параметр /C и публикует JUnit-отчет.
+//
+// Требования к стадии дымовых тестов:
+//   - агент с меткой из параметра ONE_C_AGENT и установленной платформой 1С (каталог bin в PATH);
+//   - тестовая база, в которой уже применено расширение (обновление базы — отдельная задача);
+//   - пользователь базы с правами администратора.
+//
+// Состав автоматических кейсов — см. docs/План-тестирования.md, п. 9.
+
+pipeline {
+	agent any
+
+	options {
+		timestamps()
+		buildDiscarder(logRotator(numToKeepStr: '30'))
+	}
+
+	parameters {
+		string(name: 'REPO_URL', defaultValue: 'https://gitc.dev1c.tech/bessome/ut_ec')
+		string(name: 'BRANCH', defaultValue: 'master')
+		string(name: 'COMMIT', defaultValue: '')
+		string(name: 'N8N_CALLBACK_URL', defaultValue: 'http://192.168.6.186:5678/webhook/jenkins-done')
+		string(name: 'RUN_ID', defaultValue: 'test-auto')
+
+		// --- Параметры стадии дымовых тестов 1С ---
+		booleanParam(name: 'RUN_SMOKE', defaultValue: true, description: 'Запускать дымовые тесты 1С')
+		string(name: 'ONE_C_AGENT', defaultValue: '1c-linux', description: 'Метка агента с установленной платформой 1С')
+		string(name: 'V8_BIN', defaultValue: '1cv8', description: 'Команда запуска платформы (1cv8 или полный путь)')
+		string(name: 'TEST_IB', defaultValue: '/var/lib/1c/bases/ut_ec_test', description: 'Путь к тестовой файловой ИБ')
+		string(name: 'IB_USER', defaultValue: 'Администратор', description: 'Пользователь тестовой ИБ')
+	}
+
+	environment {
+		SONAR_TOKEN = credentials('sonarq')
+		IB_PASSWORD = credentials('1c-test-admin-password')
+	}
+
+	stages {
+
+		stage('Checkout') {
+			steps {
+				git branch: params.BRANCH, url: params.REPO_URL
+			}
+		}
+
+		stage('Build') {
+			steps {
+				sh 'echo "build your project here (mvn/gradle/npm/go build)"'
+			}
+		}
+
+		stage('SonarQube Analysis') {
+			steps {
+				script {
+					def scannerHome = tool 'sonar-scanner-ce'
+					withSonarQubeEnv('sonarq') {
+						sh """
+						${scannerHome}/bin/sonar-scanner \
+						  -Dsonar.projectKey=ut_ec \
+						  -Dsonar.projectVersion=1.0.0.${BUILD_NUMBER}
+						"""
+					}
+				}
+			}
+		}
+
+		stage('Quality Gate') {
+			steps {
+				timeout(time: 10, unit: 'MINUTES') {
+					waitForQualityGate abortPipeline: true
+				}
+			}
+		}
+
+		stage('Дымовые тесты 1С') {
+			when { expression { params.RUN_SMOKE } }
+			agent { label "${params.ONE_C_AGENT}" }
+			steps {
+				script {
+					sh '''
+						set -u
+						mkdir -p build/reports build/logs
+						rm -f build/reports/junit.xml
+
+						echo "Запуск дымовых тестов: ${TEST_IB}"
+						"${V8_BIN}" ENTERPRISE \
+							/F"${TEST_IB}" \
+							/N"${IB_USER}" /P"${IB_PASSWORD}" \
+							/C"RunSmokeTests=1;Result=${WORKSPACE}/build/reports/junit.xml" \
+							/Out"${WORKSPACE}/build/logs/smoke.log" || true
+
+						echo "--- лог платформы ---"
+						cat build/logs/smoke.log 2>/dev/null || true
+
+						if [ ! -f build/reports/junit.xml ]; then
+							echo "ОШИБКА: отчет JUnit не сформирован. Проверьте, что расширение применено в тестовой базе и параметр /C передан."
+							exit 1
+						fi
+
+						echo "--- отчет JUnit ---"
+						cat build/reports/junit.xml
+					'''
+				}
+			}
+			post {
+				always {
+					script {
+						if (fileExists('build/reports/junit.xml')) {
+							junit testResults: 'build/reports/junit.xml', allowEmptyResults: true, skipPublishingChecks: true
+						}
+						archiveArtifacts artifacts: 'build/reports/junit.xml, build/logs/smoke.log', allowEmptyArchive: true
+					}
+				}
+			}
+		}
+	}
+
+	post {
+		always {
+			script {
+				// Результат дымовых тестов попадает в callback, чтобы n8n мог различать
+				// «упал анализ» и «упали тесты».
+				def smokeStatus = 'SKIPPED'
+				if (params.RUN_SMOKE) {
+					smokeStatus = (currentBuild.currentResult == 'SUCCESS') ? 'PASSED' : 'FAILED'
+				}
+
+				sh """
+					curl -s -X POST '${params.N8N_CALLBACK_URL}' \
+					     -H 'Content-Type: application/json' \
+					     -d '{"runId":"${params.RUN_ID}","status":"${currentBuild.currentResult}","buildUrl":"${BUILD_URL}","commit":"${params.COMMIT}","branch":"${params.BRANCH}","repo":"${params.REPO_URL}","smoke":"${smokeStatus}"}'
+				"""
+			}
+		}
+	}
+}

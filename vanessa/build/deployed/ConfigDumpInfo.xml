@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog._ОтветственныеЗаУстановкуЦен" id="97be3530-a64d-47eb-a34c-e6d8759824a2" configVersion="a615c6095b9c7d988c9d8ea7b8e375035a950268">
+			<Metadata name="Catalog._ОтветственныеЗаУстановкуЦен.Attribute.ПолучатьУведомления" id="8419e3d6-97f5-4ff1-b853-05eae9fea426"/>
+			<Metadata name="Catalog._ОтветственныеЗаУстановкуЦен.Attribute.АдресЭлектроннойПочты" id="9ef27bf6-b788-4b6c-9f93-3398af26e477"/>
+			<Metadata name="Catalog._ОтветственныеЗаУстановкуЦен.Attribute.ВидЦены" id="c5c8677c-eb8e-4709-ad21-ec75f97a0959"/>
+			<Metadata name="Catalog._ОтветственныеЗаУстановкуЦен.Attribute.Пользователь" id="dfbe28b7-cd46-444a-a2f7-a4595179120e"/>
+			<Metadata name="Catalog._ОтветственныеЗаУстановкуЦен.Attribute.ЦеноваяГруппа" id="ecee1f57-1e05-4d5f-819c-b83629032821"/>
+		</Metadata>
+		<Metadata name="Catalog.Валюты" id="302e6cc9-2274-467c-84c5-8196e7f8abcc" configVersion="6a44dbefa52d921d0c8c7d95f704ecbdbdffff26"/>
+		<Metadata name="Catalog.ВидыЦен" id="2c6859bb-c79d-4e87-8b49-84c853d73db4" configVersion="8aaba231b66d9ba461197175cc6949b4e6cf6a41"/>
+		<Metadata name="Catalog.ВидыЦенПоставщиков" id="386b8169-9fa8-4f9d-b45e-9e76c109958e" configVersion="5d7204b04a19e8eee47cb86af4531f71fc493aef"/>
+		<Metadata name="Catalog.Номенклатура" id="22530d35-77e6-4f24-9297-3c59e7caefda" configVersion="27130c4578ddd6eade626edeab84d3ffb51af35d"/>
+		<Metadata name="Catalog.Организации" id="a216523f-b91b-486b-9500-e00c7455e99b" configVersion="a534635fc7e343672582fe0ed6970f178c805180"/>
+		<Metadata name="Catalog.Партнеры" id="ad44a05c-d372-419c-b9b9-fbbfed3253ca" configVersion="7d967b29507e75ce17fee93d549316e9ed993390"/>
+		<Metadata name="Catalog.Пользователи" id="e83c6720-1488-4ad7-bdda-9bd4b499587b" configVersion="6f95a72b30f03679b66c6315bdb740f4cb2bd881"/>
+		<Metadata name="Catalog.УпаковкиЕдиницыИзмерения" id="2ef02a6c-ad3c-41e7-ba56-d912a9a354f2" configVersion="2c15f23f04a723a3ae31637db1dbe6ec3d7bc3e1"/>
+		<Metadata name="Catalog.ХарактеристикиНоменклатуры" id="a0a123de-dcb3-4f20-bef6-7296a2504335" configVersion="17370cdeb262467e9130fbe393d0f23c4a1b4535"/>
+		<Metadata name="Catalog.ЦеновыеГруппы" id="da572ae0-2393-4d76-bfab-beb04666fa15" configVersion="1ba82df5aea4294a9a77bd2e438c5b5d02bce419"/>
+		<Metadata name="CommonModule._ПереоценкаСервер" id="787c208c-b24e-4790-a73d-47fa74838e1b" configVersion="6633416fcce1b21d17b124139102d60baec00f06"/>
+		<Metadata name="CommonModule._ПереоценкаСервер.Module" id="787c208c-b24e-4790-a73d-47fa74838e1b.0" configVersion="79faa5c8489913b3de4621bdf702049ac0e3fb71"/>
+		<Metadata name="CommonModule._ТестыПереоценкиСервер" id="7f479ccd-46bd-4b5b-83f8-8aecc04082a2" configVersion="2a096761296ebe16da6d63e56950b9a4effeedc2"/>
+		<Metadata name="CommonModule._ТестыПереоценкиСервер.Module" id="7f479ccd-46bd-4b5b-83f8-8aecc04082a2.0" configVersion="8b7029a39554355e95d39becfd40988978a96f12"/>
+		<Metadata name="Configuration.УТ_ЕС_11_4_ПереоценкаТоваров" id="cf3c8f69-2236-4c0e-b0b4-41d9321f9a7e" configVersion="ed2bfc9cc77383d85a31a95b5cd7eab76857e67a"/>
+		<Metadata name="Configuration.УТ_ЕС_11_4_ПереоценкаТоваров.ManagedApplicationModule" id="09a956a3-5130-4932-a9b6-7dd6737e1e22.6" configVersion="0defaf058c270d06c1b49114cc22e04dd2f9e260"/>
+		<Metadata name="Configuration.УТ_ЕС_11_4_ПереоценкаТоваров.SessionModule" id="09a956a3-5130-4932-a9b6-7dd6737e1e22.7" configVersion="13e7588afbfba5018df4ea8a858cf753066a8d1e"/>
+		<Metadata name="Document.ВводОстатков" id="37cb38ad-6fe3-48ab-bde7-7e62602d5df4" configVersion="9eaaf94b30376d59b5c4ba387ecb57df156b43e0"/>
+		<Metadata name="Document.КорректировкаПриобретения" id="0b9e8366-5dbb-4f4d-b974-d675c839638d" configVersion="4b1dacdf13d45b4ba58119f91245ff2e43023552"/>
+		<Metadata name="Document.ОприходованиеИзлишковТоваров" id="249d4602-2cd6-4e4c-8aad-b1f4fb0a6077" configVersion="163aac6e1b562c380415e052069e7f965c56b2ad"/>
+		<Metadata name="Document.ПересортицаТоваров" id="4d11d307-0817-4efa-a705-573a8c1d9a6a" configVersion="f190c888fbb1f18870b37f0ec305b295a3ed70d9"/>
+		<Metadata name="Document.ПриобретениеТоваровУслуг" id="02fae5ca-4528-4fa2-b97c-079937da6374" configVersion="745a71c69168120ead4d3ae467fdc6f7f4895a7a"/>
+		<Metadata name="Document.ПриобретениеУслугПрочихАктивов" id="4992c12a-6b0e-4f79-a495-3fb10c9cee28" configVersion="2cd757acf62aba8f2a38b484b8cdd4e99fe9e2d0"/>
+		<Metadata name="Document.ПрочееОприходованиеТоваров" id="7436ef95-5492-4c17-af50-e0953c612078" configVersion="5a8bb940ce99b8789daad3fbc491292d9599ceb9"/>
+		<Metadata name="Document.УстановкаЦенНоменклатуры" id="89d49a00-7a1d-4bc6-93fe-f57f220d1b66" configVersion="51db496ed8a623963173defce1b45e031a8f941c">
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute.Характеристика" id="07b09d94-df10-4ac9-807d-7c486ffba988"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки" id="17ed749a-22fb-477d-8354-c36f51355c6a"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._ЗакупочнаяЦенаПрежняя" id="27c2098b-31ff-4004-bdf3-52a5a9714450"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._КоэффициентЭффективности" id="53f02fe0-c1bf-48e0-9cf0-229a602c74db"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._ПереоценкаЭффективна" id="57308556-71b2-48aa-b229-4657a3fe49e7"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._ПроцентИзмененияЗакупочной" id="736eca90-2982-4604-bedf-5b22079f41be"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute.Номенклатура" id="77e9f867-735f-42bc-ac0f-2c2a1c57bc7a"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._ЗакупочнаяЦена" id="8564193c-cae1-4d64-ba97-69dc794b9826"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._РезультатПроверкиМинЦены" id="88a0b238-678b-491c-976f-e7baa1e33467"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._ПричинаПереоценки" id="909e0b7e-3a17-454a-8d82-5c3705381683"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._ЭкономическийЭффект" id="a96872b7-9490-46de-9146-6645800ca409"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute.ВидЦены" id="cadd9487-d126-4e8f-8a03-9e8a2641a253"/>
+			<Metadata name="Document.УстановкаЦенНоменклатуры.TabularSection._ПоказателиПереоценки.Attribute._МинДопустимаяЦена" id="de67fabe-ed48-45e2-b2bf-d5bbe803f707"/>
+		</Metadata>
+		<Metadata name="Enum._ПричиныПереоценки" id="9aa4842b-511a-41e7-82ad-36157c89d918" configVersion="807634955764b96bfb00cd2c6b7e4253ff21a21d">
+			<Metadata name="Enum._ПричиныПереоценки.EnumValue.НижеМинимальнойЦены" id="29e2012e-eaec-4b38-b71f-91987185a840"/>
+			<Metadata name="Enum._ПричиныПереоценки.EnumValue.РучнаяКоманда" id="31c817c6-766b-424d-97a3-fe11d8a44eb4"/>
+			<Metadata name="Enum._ПричиныПереоценки.EnumValue.СущественноеИзменение" id="f087fdba-b6dd-457c-97f8-36ab1179aaf4"/>
+			<Metadata name="Enum._ПричиныПереоценки.EnumValue.ПревышениеПорога" id="f3119dc9-d897-412f-9c67-51dac5e41f98"/>
+			<Metadata name="Enum._ПричиныПереоценки.EnumValue.СнижениеМаржинальности" id="f5b51041-0dd7-4a5f-b51c-1509787e4b17"/>
+		</Metadata>
+		<Metadata name="Enum._РезультатыПроверкиМинЦены" id="d4e27d93-c846-44d0-aa4d-2c51e15279bd" configVersion="a6d310c554db16eef9cdb847857615bf9732b2f2">
+			<Metadata name="Enum._РезультатыПроверкиМинЦены.EnumValue.НижеМинимальной" id="2125c73c-9873-4c89-ad73-6583def25768"/>
+			<Metadata name="Enum._РезультатыПроверкиМинЦены.EnumValue.Соответствует" id="2a910e86-6b09-45d7-890d-af2ece9c2caa"/>
+			<Metadata name="Enum._РезультатыПроверкиМинЦены.EnumValue.НеПроверялась" id="7647cc25-e6ae-4df6-a0c2-45fac8a85b03"/>
+		</Metadata>
+		<Metadata name="Enum._СостоянияСигнала" id="e131d5e7-1e46-40c8-8e57-a2be3622cd52" configVersion="b5c473cd2b9a37a179b109e2061e678091805fe0">
+			<Metadata name="Enum._СостоянияСигнала.EnumValue.ОтклоненПоЭкономике" id="00882bd4-b7d2-40a4-ae3a-296618f5eaa4"/>
+			<Metadata name="Enum._СостоянияСигнала.EnumValue.ВключенВПроект" id="055c678f-0fb9-474e-870c-190ae54e5b33"/>
+			<Metadata name="Enum._СостоянияСигнала.EnumValue.ОтклоненПользователем" id="d9830abe-76ab-48a4-a7a7-194697d8d4d4"/>
+			<Metadata name="Enum._СостоянияСигнала.EnumValue.Новый" id="f7c2b326-4090-40d0-a2e6-daa7b99cff1d"/>
+		</Metadata>
+		<Metadata name="Enum._СпособыРасчетаПорога" id="8d241801-e816-4218-8671-d90936a2449b" configVersion="bfd1f9ac63af2e59009d9290497a454649cfd2b2">
+			<Metadata name="Enum._СпособыРасчетаПорога.EnumValue.ПоУмолчанию" id="229fb83a-49cc-492d-b715-d31fb1590da9"/>
+			<Metadata name="Enum._СпособыРасчетаПорога.EnumValue.ПоЦеновойГруппе" id="35fa6d24-6cb0-4c0f-aef1-05b251793cf3"/>
+			<Metadata name="Enum._СпособыРасчетаПорога.EnumValue.ПоНоменклатуре" id="4ad8060e-aa95-42a8-a35d-45fd4177fc41"/>
+		</Metadata>
+		<Metadata name="Enum.СтавкиНДС" id="c20f7efe-f186-4310-a6e2-97c12ed32172" configVersion="a6e3d1bd773ae7ac2d9f491226d92479c8ec295e"/>
+		<Metadata name="EventSubscription._ОбработкаОтменыПроведенияДокумента" id="486af090-7f74-4a58-853e-801fc8299114" configVersion="c2832b97cbd0d1afd3ef1689c0d768eb13626a38"/>
+		<Metadata name="EventSubscription._ОбработкаПроведенияПоступления" id="ce20da92-6157-418c-bf89-d3b2f2a7f294" configVersion="f3c80f532ab95456314b5a31bea88da98d829dcc"/>
+		<Metadata name="InformationRegister._ЗакупочныеЦены" id="13a5e347-c8e0-4313-8737-387a6857ddbc" configVersion="ed21930fa1ced477573585971cdb59adb2a31d4f">
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Resource.СтавкаНДС" id="053ec70d-beb3-4d7f-aabb-c1d19ad0aabb"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Dimension.Характеристика" id="265a0ff5-8137-49f6-ad51-adbfee89f152"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Dimension.ДокументПоступления" id="5c4ee6ad-7596-4682-bfd5-3a8b951a9ee0"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Dimension.Партнер" id="5fc14a0d-eebf-4c22-b245-11d885e25b75"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Resource.Организация" id="8551d548-3378-44b3-9db3-e7332961d1d4"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Dimension.ВидЦеныПоставщика" id="9b0556a1-98d6-46fa-a266-8bcc1e73fc79"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Resource.Упаковка" id="a523ab89-ec58-4572-ac27-e854c1605137"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Resource.ЦенаСНДС" id="a9a7b824-6c52-41e4-a2e3-8f9291fb0717"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Resource.ЦенаБезНДС" id="e79d3dbf-46d4-4e8d-8295-c68bceb2065f"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Dimension.Номенклатура" id="f35a2ef2-c88e-403a-ae13-ed4db4c51906"/>
+			<Metadata name="InformationRegister._ЗакупочныеЦены.Resource.Валюта" id="f9a2ff72-c442-4fcb-b256-c88e12f303d2"/>
+		</Metadata>
+		<Metadata name="InformationRegister._НастройкиПереоценки" id="f303fa10-793a-411c-9e47-b76daf96cd98" configVersion="d091d232e0f6c148bcb85128755402388fe16ddf">
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.Использовать" id="0c446dec-181f-4007-86b2-a51dfc52b601"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.МинимальныйПорог" id="15212b39-59cf-435e-9a94-b192de24efc4"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.ГоризонтРасчетаДней" id="1f0696a0-ac5e-459d-8026-4c0659c4b423"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.ПорогПоУмолчанию" id="2837c0db-115d-42cf-a6a1-17b60b52bc11"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Dimension.ВидЦены" id="3bc7a3b6-0c7d-4570-8e0a-b3adb0390c0c"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.ГлубинаПродажДней" id="6dd0c2c8-3601-475a-86a1-7b734e17bb70"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.ЭластичностьСпроса" id="7085edd1-ec71-46ab-a1d7-b43c4e1c6c36"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.ВидЦеныПоставщика" id="74fb1907-4f6d-4d5e-b8c9-d8777b2b2b3f"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.КоэффициентЗапаса" id="79d25469-cfdc-42d5-a19f-9ee31f908810"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.МинКоличествоИзменений" id="987c9118-15ed-4273-a878-765f547b78b8"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.МаксимальныйПорог" id="b54ebe50-f251-4dce-8a8c-9c10577ab896"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.ГлубинаАнализаМесяцев" id="d879413a-3a40-4688-b167-37e11bfcf116"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.СтоимостьПереоценкиПозиции" id="e6e0e3db-904e-44c1-a182-a4eafd46ad11"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.ЦелеваяМаржа" id="fcd3331b-0e03-4eae-92b9-af0b68de5abe"/>
+			<Metadata name="InformationRegister._НастройкиПереоценки.Resource.МинимальнаяНаценка" id="fd6a9fd0-9294-4e42-8265-5916c348723c"/>
+		</Metadata>
+		<Metadata name="InformationRegister._ОчередьПереоценки" id="d4a1b129-dcc1-48cf-ba83-fe1a0e834f62" configVersion="e459a9ed7f3e5b225be043d71fda37d821ce7991">
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.Состояние" id="05cc1e88-2fa9-446c-8cce-29eb7f3dcebc"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ПроцентИзменения" id="064bc9d2-608b-41dc-b6f1-a486e5352464"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ПорогПроцент" id="1b89ae40-9c71-4e10-b726-497cb487e6a6"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.КоэффициентЭффективности" id="1ffba659-2212-4d0f-ae70-361f88f7a663"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.Причина" id="2e7fa881-0460-414d-a64b-1367c7a5be02"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ДатаСигнала" id="45ec2a5c-ccf5-4e57-86b2-e2b7473c12f3"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ПроектУстановкиЦен" id="47e62cbd-09a9-4404-954b-a93976ea2c02"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ЗакупочнаяЦенаБаза" id="6a433c3a-9820-477a-9c92-c739350086da"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.МаржаПроцент" id="760cb62a-df34-4d56-b3df-2c1cb187b224"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.РезультатПроверкиМинЦены" id="7cd0f42f-1070-417c-a8ca-6492044fe159"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ЭкономическийЭффект" id="91f6d12b-45d9-414e-8599-43ffc17f4483"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Dimension.ВидЦены" id="96c6546e-a644-46c4-8d2f-760300fadc40"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ЗакупочнаяЦенаТекущая" id="a5d5beec-8a49-40b6-be3f-aa4d2168cf5d"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Dimension.Характеристика" id="a8c6a196-e9a1-429d-a619-fe24c23f3743"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.МинДопустимаяЦена" id="b492fce2-5dc2-4dc9-8aab-29e967702dfe"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ПродажнаяЦенаТекущая" id="bd709e4f-783c-4232-9865-2fa93eab9676"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Resource.ПереоценкаЭффективна" id="c4e4cb7b-28dd-41b1-93e7-b7cc10b251b0"/>
+			<Metadata name="InformationRegister._ОчередьПереоценки.Dimension.Номенклатура" id="d9a7f490-16ab-48c4-9f2d-6d32830daaff"/>
+		</Metadata>
+		<Metadata name="InformationRegister._ПорогиПереоценки" id="6723ba69-1b8d-43fc-b072-4a98a3a09501" configVersion="017bde2b3761c229f9cdd5e0ae01029d330b9be1">
+			<Metadata name="InformationRegister._ПорогиПереоценки.Dimension.Номенклатура" id="133175c1-875a-454b-9bda-69b9c33f3a69"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Dimension.Характеристика" id="146a77f1-9ab3-402f-ab16-8f2ed28e495c"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.СреднееИзменение" id="169c31a1-1997-4c74-b125-e01fd14636ba"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.УчаствоватьВАвтоматическойПереоценке" id="1b34cf6d-feae-4183-b3b9-953ba5623f6f"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Dimension.ВидЦены" id="3f681c95-72e9-43d1-94b0-69e732513d34"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.ДатаРасчета" id="46bd4545-6976-4a0a-b7be-6eca1c030c85"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.МаксИзменение" id="4c5581f7-7c19-495d-b870-7afef1a0e33e"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.КоличествоИзменений" id="61269f05-fc66-4955-b60d-6d0e2403f598"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.СКО" id="86b01740-74a0-4bd1-9950-e94656bc9d3c"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.СпособРасчета" id="9d618145-cda4-4da2-af57-e681dc436abd"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.ПорогПроцент" id="a245b664-dd35-426c-b833-63a6d1052073"/>
+			<Metadata name="InformationRegister._ПорогиПереоценки.Resource.МедианаИзменения" id="b9f33c0e-c0f4-4be4-afbd-89b17897224e"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="6e7e43d3-530e-4f1e-a8da-c91fd764b5a8" configVersion="4bafc28820dedc3d222e9f8b04f348eefeddfde0"/>
+		<Metadata name="Report._АнализКолебанийЗакупочныхЦен" id="e90ea277-d0d6-4a29-aa9d-8cc70bcd7466" configVersion="d37d5c31b1154987b16267afc58b4417cb486e56"/>
+		<Metadata name="Report._АнализКолебанийЗакупочныхЦен.Template.ОсновнаяСхемаКомпоновкиДанных" id="8579f43d-8989-40ed-8edc-90dc2aaea33e" configVersion="d087858ac332e182739367e7fab643466a93c7ac"/>
+		<Metadata name="Report._АнализКолебанийЗакупочныхЦен.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="8579f43d-8989-40ed-8edc-90dc2aaea33e.0" configVersion="a899a2c2f72385ce30f1af0cb69dbf08b4e3e969"/>
+		<Metadata name="Role._ОсновнаяРоль" id="4a578318-d7c0-4bbc-8b44-0fe395b13854" configVersion="04158bebe5a394a6a53e247ae8e8db0393c39bc8"/>
+		<Metadata name="Role._ОсновнаяРоль.Rights" id="4a578318-d7c0-4bbc-8b44-0fe395b13854.0" configVersion="945ca08e5fa00dd442aaa42b9afe0f4ca7f73d26"/>
+		<Metadata name="ScheduledJob._РасчетПороговПереоценки" id="14bc42e5-72f9-4ae5-9704-bc900afbb436" configVersion="fedfc5c35295846007815cd9712328c76daa7aa6"/>
+		<Metadata name="ScheduledJob._РасчетПороговПереоценки.Schedule" id="14bc42e5-72f9-4ae5-9704-bc900afbb436.0" configVersion="e35d63029f5001f2a392c01d38d9cd423c56a1eb"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

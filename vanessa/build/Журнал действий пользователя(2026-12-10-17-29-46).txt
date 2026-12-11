@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<uilog xmlns:d1p1="http://v8.1c.ru/8.3/uilog">
+	<ClientApplicationWindow caption="[КОПИЯ] Управление торговлей, редакция *">
+		<Form title="[КОПИЯ] Управление торговлей, редакция *">
+			<FormGroup name="Content" title="Content">
+				<FormGroup name="BottomGroup" title="Bottom group">
+					<FormGroup name="Buttons" title="Buttons">
+						<FormButton name="Button0" title="Завершить работу">
+							<click/>
+						</FormButton>
+					</FormGroup>
+				</FormGroup>
+			</FormGroup>
+		</Form>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow caption="Ввод начальных остатков (создание)">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow caption="Очередь переоценки товаров">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow caption="Пороги переоценки">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow caption="Настройки автоматической переоценки">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow caption="Закупочные цены номенклатуры">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow caption="Приобретение товаров и услуг">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow caption="Документы ввода начальных остатков">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow startPage="true">
+		<close/>
+	</ClientApplicationWindow>
+	<ClientApplicationWindow isMain="true">
+		<close/>
+	</ClientApplicationWindow>
+</uilog>

@@ -1,0 +1,43 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261211085533
+Имя пользователя: ENISEY\itc14
+Запуск от имени пользователя: ENISEY\itc14
+Имя конфигурации: 
+Компьютер: WS-ITC14 (Microsoft Windows NT 10.0.19044.0)
+Ведущее приложение: powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/luponos/edt/utEnis/VA/start.ps1 -SkipDeploy
+ИД процесса: 13024
+PSVersion: 5.1.19041.7940
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.7940
+BuildVersion: 10.0.19041.7940
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+1/3 Развёртывание расширения пропущено (-SkipDeploy).
+2/3 Параметры Vanessa и запуск /TESTMANAGER
+     параметры: C:\Users\itc14\AppData\Local\Temp\va-run\VAParams.json
+     тест-клиент поднят заранее (pid 7996), ждём 20 c
+  -> Vanessa /TESTMANAGER (тест-клиента поднимает сама)
+     pid менеджера 14780, ждём окончания прогона
+     прогон закончен: логи не менялись 60 c, тест-клиентов в работе — 2
+3/3 Закрытие клиентов
+     менеджер (pid 14780) закрываю после прогона
+     тест-клиент (pid 7996) снимаю принудительно
+     тест-клиент: снято процессов — 0
+     менеджер: снято процессов — 0
+
+--- Итог ---------------------------------------------------
+Лог прогона:      C:\luponos\edt\EC_UT_114_git\УТ_ЕС_11_4_ПереоценкаТоваров\build\run.log
+Лог Vanessa:      C:\luponos\edt\EC_UT_114_git\УТ_ЕС_11_4_ПереоценкаТоваров\build\va-out.txt
+Статус сценариев: C:\luponos\edt\EC_UT_114_git\УТ_ЕС_11_4_ПереоценкаТоваров\build\BuildStatus.log
+JUnit:            C:\luponos\edt\EC_UT_114_git\УТ_ЕС_11_4_ПереоценкаТоваров\build\reports
+Статус сценариев не записан — смотрите лог Vanessa.
+  smoke-junit.xml: tests=24, failures=1
+Код завершения: 3
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261211085654
+**********************
