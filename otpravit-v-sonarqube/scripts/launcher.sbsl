@@ -25,6 +25,10 @@ methods:
         + " -Dsonar.projectKey=" + КлючПроекта
         + " -Dsonar.sources=" + СписокИсточников.Соединить(",")
         + " -Dsonar.sourceEncoding=UTF-8"
+        + " -Dsonar.scm.disabled=true"
+        + " -Dsonar.inclusions=**/*.bsl"
+        + " -Dsonar.exclusions=**/Templates/**/*,**/Help/**/*"
+        + " -Dsonar.cpd.exclusions=**/*"
         + " -Dsonar.host.url=" + Сервер
         + " -Dsonar.token=" + Токен
         + " > \"" + Лог + "\" 2>&1"

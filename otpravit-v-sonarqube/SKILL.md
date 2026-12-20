@@ -35,8 +35,12 @@ description: Отправка конфигурации 1С (BSL) на анали
 ```
 C:\sonar-scanner\bin\sonar-scanner.bat
   -Dsonar.projectKey=<ключ>
-  -Dsonar.sources=./<Проект>/src
+  -Dsonar.sources=./<Проект>/src[,./<Проект2>/src...]
   -Dsonar.sourceEncoding=UTF-8
+  -Dsonar.inclusions=**/*.bsl
+  -Dsonar.exclusions=**/Templates/**/*,**/Help/**/*
+  -Dsonar.scm.disabled=true
+  -Dsonar.cpd.exclusions=**/*
   -Dsonar.host.url=https://sonarq.dev1c.tech
   -Dsonar.token=<токен>
 ```
@@ -77,6 +81,37 @@ executor sonar_scan.sbsl::Хвост               # дочитать лог о�
 | `HTTP 401 Unauthorized` на `api/v2/analysis/version` | токен не принят: неверный, отозван, чужая учётка |
 | `EXECUTION FAILURE` + `You must define the following mandatory properties` | не передан `projectKey`/`sources`/`host.url` |
 | предупреждение о нескольких конфигурационных корнях | в `sonar.sources` попали несколько `Configuration.mdo` — сузить путь до одного проекта |
+| `Failed to upload report: POST .../api/ce/submit` + `HttpTimeoutException` | отчёт слишком велик, не уложился в лимит загрузки — см. раздел «Размер отчёта» |
+| `Unable to highlight file …` / `Too many duplication references` | нефатальные дефекты плагина и CPD: файл остаётся без подсветки, скан продолжается |
+
+## Размер отчёта и таймаут загрузки (проверено фактически)
+
+Загрузка отчёта — единственное место, где анализ теряется целиком: локально всё считается, а на сервер
+не уезжает ничего. Замеры на УТ 11.5 (13 617 файлов `.bsl`):
+
+| Прогон | Настройки | Отчёт | Итог |
+|---|---|---|---|
+| полный каталог | без фильтров | 1.0 ГБ (zip) | `EXECUTION FAILURE`, обрыв через ~300 с |
+| основная + 11 расширений | `scm.disabled`, `inclusions=**/*.bsl`, `ws.timeout=600` | 207 МБ | `EXECUTION FAILURE`, обрыв ровно через 90 с |
+
+Выводы:
+
+- `sonar.ws.timeout` **на загрузку отчёта не действует**: при значении 600 обрыв случился на 90-й секунде,
+  то есть режет уже сервер или прокси перед ним. Клиентский потолок по умолчанию — около 300 с.
+- Скорость выгрузки — единицы МБ/с (207 МБ не ушли за 90 с). Значит целевой размер отчёта —
+  **десятки мегабайт**, при 500 МБ и выше нужен поднятый таймаут на прокси сервера, иначе не проедет.
+- Что уменьшает отчёт, по убыванию эффекта:
+  1. `sonar.cpd.exclusions=**/*` — снимает блоки дублирований (в логе это тысячи
+     `Too many duplication references`, а сам расчёт — `CPD Executor`);
+  2. `sonar.scm.disabled=true` — убирает blame и многоминутный `SCM Publisher`;
+  3. `sonar.inclusions=**/*.bsl` + `sonar.exclusions=**/Templates/**/*,**/Help/**/*` — выкидывает
+     html/js и вложения шаблонов, для BSL-анализа бесполезные.
+- После неудачи `.scannerwork` очищается (остаётся только `.sonar_lock`), собранный zip удаляется —
+  повторно отправить готовый отчёт нечем. Штатного «upload only» у сканера нет: повтор всегда
+  означает новый анализ. Если нужна переиспользуемая выгрузка, отчёт надо сохранять на диск
+  до отправки и слать в `/api/ce/submit` своим клиентом.
+- Память: `SONAR_SCANNER_OPTS=-Xmx12g -Xms12g` хватает (фактически занято ~9 ГБ); поднимать выше
+  имеет смысл только при свободной RAM — при 32 ГБ на машине и 13 ГБ у EDT свободных остаётся ~2 ГБ.
 
 ## Грабли языка Элемент (проверено компилятором)
 
